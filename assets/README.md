@@ -14,6 +14,8 @@ Legal name **PT. Levidev Studio Digital** appears on letterhead only, not in log
 | `kit/` | Brand kit (platform icons, social cards, boards, HTML previews). Open `kit/presentation-board.html` from this folder. |
 | `posts/` | GBP post images (`services-*`, `start-*`, EN/ID). |
 | `letterhead/` | A4 HTML/PDF/SVG kopsurat — see `letterhead/README.md`. |
+| `linkedin-banner/` | LinkedIn company page cover (1128×191): `company-cover.svg`, 2x `company-cover.png`, and the `build.py` that generates both. |
+| `youtube-banner/` | YouTube channel art (2048×1152) and channel icon (800×800): `channel-banner.svg`/`.png`, `channel-icon.png`, and the `build.py` that generates them. |
 | `schema-*.jsonld` | Structured data snippets for the site. |
 
 ## Naming cheat sheet (canonical root → GBP PNG)
@@ -52,6 +54,18 @@ Legal name **PT. Levidev Studio Digital** appears on letterhead only, not in log
 Upload raster: `assets/gbp/banner.png`, `assets/gbp/banner-light.png` (from the matching **static** SVG via `rsvg-convert` at 904×256).
 
 Animated banners keep full opacity at frame 0 so static IDE preview stays readable; motion is rose float, cursor blink, and service-row emphasis (see `@keyframes` in the animated SVGs).
+
+## LinkedIn company cover (1128×191)
+
+Upload `assets/linkedin-banner/company-cover.png` (2256×382). The copy sits right of x=336 and between y=30 and y=160, clear of the page logo in the bottom-left and of the phone crop. `preview-page.png` is a mock of the page with the dark and light icon; its logo position is an estimate, not a LinkedIn measurement.
+
+Rebuild from `assets/linkedin-banner/`: `uv run build.py <fonts_dir> <simple_icons_dir>` (inputs listed at the top of `build.py`). Text is outlined to paths, so the SVG needs no fonts.
+
+## YouTube channel art (2048×1152)
+
+Upload `assets/youtube-banner/channel-banner.png` (banner) and `assets/youtube-banner/channel-icon.png` (icon, from `icon-only-dark.svg`). Copy and mark sit inside the 1235×338 safe area every device shows (x 406–1641, y 407–745); stack tiles and tool cards fill the 2048×423 desktop band; the lattice and glow fill the rest for TV.
+
+Rebuild from `assets/youtube-banner/`: `uv run build.py <fonts_dir> <simple_icons_dir>` (same inputs as the LinkedIn build).
 
 ## Quick open
 
