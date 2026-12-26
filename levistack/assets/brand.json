@@ -1,0 +1,28 @@
+{
+  "product": "Levistack",
+  "id": "levistack",
+  "selection": "A",
+  "tagline": "Guide a coding agent through a checked workflow.",
+  "workflow": [
+    "Route",
+    "Build",
+    "Verify"
+  ],
+  "colors": [
+    "#9681ce",
+    "#554081",
+    "#282443",
+    "#f3f0f4"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#3b304e",
+    "#211d30"
+  ]
+}

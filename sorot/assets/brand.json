@@ -1,0 +1,28 @@
+{
+  "product": "Sorot",
+  "id": "sorot",
+  "selection": "A",
+  "tagline": "Open text tools at your cursor on Mac.",
+  "workflow": [
+    "Select",
+    "Transform",
+    "Paste"
+  ],
+  "colors": [
+    "#cfef7b",
+    "#77b438",
+    "#344d2a",
+    "#f9fcea"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#35432a",
+    "#1b2b25"
+  ]
+}

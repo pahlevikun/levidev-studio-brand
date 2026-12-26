@@ -1,0 +1,28 @@
+{
+  "product": "Rona",
+  "id": "rona",
+  "selection": "Lama",
+  "tagline": "An analog film camera that makes you wait.",
+  "workflow": [
+    "Load",
+    "Shoot",
+    "Develop"
+  ],
+  "colors": [
+    "#ff9952",
+    "#d95328",
+    "#562b24",
+    "#fff2e6"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#483024",
+    "#231d21"
+  ]
+}

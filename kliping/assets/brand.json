@@ -1,0 +1,28 @@
+{
+  "product": "Kliping",
+  "id": "kliping",
+  "selection": "Lama",
+  "tagline": "Save links from any app, sorted on your phone.",
+  "workflow": [
+    "Save",
+    "Organize",
+    "Read"
+  ],
+  "colors": [
+    "#ffe373",
+    "#f9b42d",
+    "#624d26",
+    "#fffbe9"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#49352a",
+    "#281f20"
+  ]
+}

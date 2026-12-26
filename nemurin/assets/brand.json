@@ -1,0 +1,28 @@
+{
+  "product": "Nemurin",
+  "id": "nemurin",
+  "selection": "A",
+  "tagline": "Sleep sounds that play all night.",
+  "workflow": [
+    "Mix",
+    "Play",
+    "Rest"
+  ],
+  "colors": [
+    "#5653be",
+    "#181952",
+    "#131633",
+    "#ebeaf2"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#2d2c51",
+    "#141a31"
+  ]
+}

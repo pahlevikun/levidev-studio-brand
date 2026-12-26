@@ -1,0 +1,28 @@
+{
+  "product": "Wellness Log",
+  "id": "wellness-log",
+  "selection": "A",
+  "tagline": "Your health log, in one place.",
+  "workflow": [
+    "Log",
+    "Check",
+    "Reflect"
+  ],
+  "colors": [
+    "#21836b",
+    "#06493d",
+    "#0c272b",
+    "#e5f0e9"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#224a3e",
+    "#132c2c"
+  ]
+}

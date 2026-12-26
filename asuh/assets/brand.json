@@ -1,0 +1,28 @@
+{
+  "product": "Asuh",
+  "id": "asuh",
+  "selection": "A",
+  "tagline": "A day-by-day journal for motherhood.",
+  "workflow": [
+    "Log",
+    "Nurture",
+    "Show up"
+  ],
+  "colors": [
+    "#f6a77f",
+    "#c45741",
+    "#4f2c2d",
+    "#fef4eb"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#4c3039",
+    "#281e2c"
+  ]
+}

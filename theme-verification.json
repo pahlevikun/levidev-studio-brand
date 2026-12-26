@@ -1,0 +1,32 @@
+{
+  "products": 25,
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "primaryFont": "Lekuk",
+  "secondaryFont": "Fraunces",
+  "svgCount": 6375,
+  "studioFont": "Lekuk",
+  "motion": {
+    "products": 25,
+    "studio": true,
+    "animatedSVGs": 312,
+    "pages": 28,
+    "checks": [
+      "browser animation sampling",
+      "reduced motion",
+      "decoded image loading",
+      "theme switching",
+      "pause and resume",
+      "375px and 1280px overflow"
+    ]
+  },
+  "checks": [
+    "SVG XML parsing",
+    "PNG companion coverage",
+    "theme image paths",
+    "25 Full kit audits",
+    "archive CRC"
+  ]
+}

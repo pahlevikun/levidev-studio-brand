@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Gym Super final minimal barbell candidate"><defs><linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B1C247" /><stop offset="1" stop-color="#3A4011" /></linearGradient></defs><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)" /><g transform="rotate(-4 256 270)">
+<path d="M130 270H382" stroke="#FDF6EC" stroke-width="20" stroke-linecap="round" />
+<rect x="120" y="204" width="34" height="132" rx="10" fill="#FDF6EC" />
+<rect x="162" y="220" width="22" height="100" rx="8" fill="#FDF6EC" />
+<rect x="328" y="220" width="22" height="100" rx="8" fill="#FDF6EC" />
+<rect x="358" y="204" width="34" height="132" rx="10" fill="#FDF6EC" />
+<circle cx="256" cy="270" r="16" fill="#E8D98A" />
+</g></svg>

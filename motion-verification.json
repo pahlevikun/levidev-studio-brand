@@ -1,0 +1,14 @@
+{
+  "products": 25,
+  "studio": true,
+  "animatedSVGs": 312,
+  "pages": 28,
+  "checks": [
+    "browser animation sampling",
+    "reduced motion",
+    "decoded image loading",
+    "theme switching",
+    "pause and resume",
+    "375px and 1280px overflow"
+  ]
+}

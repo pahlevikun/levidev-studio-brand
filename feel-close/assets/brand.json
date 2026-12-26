@@ -1,0 +1,28 @@
+{
+  "product": "Feel Close",
+  "id": "feel-close",
+  "selection": "B",
+  "tagline": "Their smile, kept close all day.",
+  "workflow": [
+    "Receive",
+    "Keep",
+    "Remember"
+  ],
+  "colors": [
+    "#fd9eaa",
+    "#b52158",
+    "#4a1935",
+    "#fff3f0"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#593347",
+    "#2a1c2f"
+  ]
+}

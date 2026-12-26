@@ -1,0 +1,28 @@
+{
+  "product": "seatpack",
+  "id": "seatpack",
+  "selection": "A",
+  "tagline": "Copy Chrome profiles and Cursor, VS Code, and Android Studio plugins when you change Macs.",
+  "workflow": [
+    "Choose",
+    "Pack",
+    "Restore"
+  ],
+  "colors": [
+    "#ff7561",
+    "#cb2138",
+    "#51192a",
+    "#ffeee7"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#4d2b38",
+    "#291c2b"
+  ]
+}

@@ -1,0 +1,702 @@
+[
+  {
+    "product": "ApplyDiff",
+    "id": "applydiff",
+    "selection": "A",
+    "tagline": "Review your CV edits",
+    "workflow": [
+      "Review",
+      "Edit",
+      "Export"
+    ],
+    "colors": [
+      "#ffe087",
+      "#f3b636",
+      "#5f4d29",
+      "#fffbec"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#39372b",
+      "#1e211d"
+    ]
+  },
+  {
+    "product": "Asuh",
+    "id": "asuh",
+    "selection": "A",
+    "tagline": "Jurnal harian ibu",
+    "workflow": [
+      "Catat",
+      "Rawat",
+      "Temani"
+    ],
+    "colors": [
+      "#f6a77f",
+      "#c45741",
+      "#4f2c2d",
+      "#fef4eb"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#4c3039",
+      "#281e2c"
+    ]
+  },
+  {
+    "product": "Eave",
+    "id": "eave",
+    "selection": "A",
+    "tagline": "Scripts in your menu bar",
+    "workflow": [
+      "Write",
+      "Schedule",
+      "Run"
+    ],
+    "colors": [
+      "#555648",
+      "#232720",
+      "#171b21",
+      "#ebebe4"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#353c35",
+      "#181f1d"
+    ]
+  },
+  {
+    "product": "Evidence-first App Builder",
+    "id": "evidence-first-app-builder",
+    "selection": "A",
+    "tagline": "Plan before you build",
+    "workflow": [
+      "Plan",
+      "Design",
+      "Prove"
+    ],
+    "colors": [
+      "#587796",
+      "#14283d",
+      "#111c2b",
+      "#eceeee"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#2e4354",
+      "#16242f"
+    ]
+  },
+  {
+    "product": "Feel Close",
+    "id": "feel-close",
+    "selection": "B",
+    "tagline": "Keep a smile close",
+    "workflow": [
+      "Receive",
+      "Keep",
+      "Remember"
+    ],
+    "colors": [
+      "#fd9eaa",
+      "#b52158",
+      "#4a1935",
+      "#fff3f0"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#593347",
+      "#2a1c2f"
+    ]
+  },
+  {
+    "product": "Gym Super",
+    "id": "gym-super",
+    "selection": "A",
+    "tagline": "Track every lift",
+    "workflow": [
+      "Plan",
+      "Lift",
+      "Log"
+    ],
+    "colors": [
+      "#cfdb64",
+      "#94ad33",
+      "#3e4a28",
+      "#f9fae8"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#38432c",
+      "#1b261f"
+    ]
+  },
+  {
+    "product": "KertaScan",
+    "id": "kertascan",
+    "selection": "Lama",
+    "tagline": "From paper to PDF",
+    "workflow": [
+      "Scan",
+      "Straighten",
+      "Export"
+    ],
+    "colors": [
+      "#c1d9ff",
+      "#8ab2ef",
+      "#3b4c6a",
+      "#f8fafa"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#2d405b",
+      "#182638"
+    ]
+  },
+  {
+    "product": "Kliping",
+    "id": "kliping",
+    "selection": "Lama",
+    "tagline": "Your reading list, sorted",
+    "workflow": [
+      "Save",
+      "Organize",
+      "Read"
+    ],
+    "colors": [
+      "#ffe373",
+      "#f9b42d",
+      "#624d26",
+      "#fffbe9"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#49352a",
+      "#281f20"
+    ]
+  },
+  {
+    "product": "Lekuk",
+    "id": "lekuk",
+    "selection": "Lama",
+    "tagline": "A typeface drawn in code",
+    "workflow": [
+      "Write",
+      "Shape",
+      "Connect"
+    ],
+    "colors": [
+      "#64359c",
+      "#361268",
+      "#1d143a",
+      "#ede7ee"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#39284f",
+      "#1e192e"
+    ]
+  },
+  {
+    "product": "Levistack",
+    "id": "levistack",
+    "selection": "A",
+    "tagline": "A guide for coding agents",
+    "workflow": [
+      "Route",
+      "Build",
+      "Verify"
+    ],
+    "colors": [
+      "#9681ce",
+      "#554081",
+      "#282443",
+      "#f3f0f4"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#3b304e",
+      "#211d30"
+    ]
+  },
+  {
+    "product": "Logo Kit SVG",
+    "id": "logo-kit-svg",
+    "selection": "B",
+    "tagline": "From repo to logo",
+    "workflow": [
+      "Read",
+      "Draw",
+      "Export"
+    ],
+    "colors": [
+      "#69d68f",
+      "#208754",
+      "#163d34",
+      "#eef9ed"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#294539",
+      "#152a27"
+    ]
+  },
+  {
+    "product": "mdz",
+    "id": "mdz",
+    "selection": "A",
+    "tagline": "Web pages to Markdown",
+    "workflow": [
+      "Fetch",
+      "Extract",
+      "Save"
+    ],
+    "colors": [
+      "#65ccfa",
+      "#1674bc",
+      "#123658",
+      "#edf8f9"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#263e57",
+      "#142537"
+    ]
+  },
+  {
+    "product": "Nemurin",
+    "id": "nemurin",
+    "selection": "A",
+    "tagline": "Sounds for sleep",
+    "workflow": [
+      "Mix",
+      "Play",
+      "Rest"
+    ],
+    "colors": [
+      "#5653be",
+      "#181952",
+      "#131633",
+      "#ebeaf2"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#2d2c51",
+      "#141a31"
+    ]
+  },
+  {
+    "product": "Polyglot Copywriter",
+    "id": "polyglot-copywriter",
+    "selection": "A",
+    "tagline": "Edit across languages",
+    "workflow": [
+      "Read",
+      "Revise",
+      "Check"
+    ],
+    "colors": [
+      "#21c4bd",
+      "#007573",
+      "#0a373e",
+      "#e5f7f2"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#22494a",
+      "#142b32"
+    ]
+  },
+  {
+    "product": "Proofmint",
+    "id": "proofmint",
+    "selection": "Lama",
+    "tagline": "Share redacted screenshots",
+    "workflow": [
+      "Capture",
+      "Review",
+      "Share"
+    ],
+    "colors": [
+      "#8666d6",
+      "#452888",
+      "#231c46",
+      "#f1ecf5"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#352c50",
+      "#1d1b30"
+    ]
+  },
+  {
+    "product": "Ramu",
+    "id": "ramu",
+    "selection": "Lama",
+    "tagline": "Trim photos and clips",
+    "workflow": [
+      "Pick",
+      "Trim",
+      "Save"
+    ],
+    "colors": [
+      "#ffb2d5",
+      "#eb77af",
+      "#5d3753",
+      "#fff5f5"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#4d2b40",
+      "#281b2c"
+    ]
+  },
+  {
+    "product": "Rona",
+    "id": "rona",
+    "selection": "Lama",
+    "tagline": "Film worth waiting for",
+    "workflow": [
+      "Load",
+      "Shoot",
+      "Develop"
+    ],
+    "colors": [
+      "#ff9952",
+      "#d95328",
+      "#562b24",
+      "#fff2e6"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#483024",
+      "#231d21"
+    ]
+  },
+  {
+    "product": "seatpack",
+    "id": "seatpack",
+    "selection": "A",
+    "tagline": "Take your setup with you",
+    "workflow": [
+      "Choose",
+      "Pack",
+      "Restore"
+    ],
+    "colors": [
+      "#ff7561",
+      "#cb2138",
+      "#51192a",
+      "#ffeee7"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#4d2b38",
+      "#291c2b"
+    ]
+  },
+  {
+    "product": "seatsweep",
+    "id": "seatsweep",
+    "selection": "B",
+    "tagline": "Clean up your Mac",
+    "workflow": [
+      "Scan",
+      "Review",
+      "Clean"
+    ],
+    "colors": [
+      "#87eeff",
+      "#289dc9",
+      "#18455c",
+      "#f1fcfa"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#244757",
+      "#142c39"
+    ]
+  },
+  {
+    "product": "Shotframe",
+    "id": "shotframe",
+    "selection": "A",
+    "tagline": "Frame your screenshots",
+    "workflow": [
+      "Capture",
+      "Frame",
+      "Export"
+    ],
+    "colors": [
+      "#ffba4c",
+      "#d76719",
+      "#56321f",
+      "#fff6e5"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#48352a",
+      "#271f24"
+    ]
+  },
+  {
+    "product": "Sorot",
+    "id": "sorot",
+    "selection": "A",
+    "tagline": "Text tools at your cursor",
+    "workflow": [
+      "Select",
+      "Transform",
+      "Paste"
+    ],
+    "colors": [
+      "#cfef7b",
+      "#77b438",
+      "#344d2a",
+      "#f9fcea"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#35432a",
+      "#1b2b25"
+    ]
+  },
+  {
+    "product": "Stowly",
+    "id": "tabshelf",
+    "selection": "Lama",
+    "tagline": "Save tabs for later",
+    "workflow": [
+      "Stash",
+      "Organize",
+      "Return"
+    ],
+    "colors": [
+      "#20bc84",
+      "#00664a",
+      "#0a3130",
+      "#e5f6eb"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#214638",
+      "#122b29"
+    ]
+  },
+  {
+    "product": "Tidepost",
+    "id": "tidepost",
+    "selection": "A",
+    "tagline": "Mail across the water",
+    "workflow": [
+      "Collect",
+      "Carry",
+      "Deliver"
+    ],
+    "colors": [
+      "#f6c087",
+      "#b5667e",
+      "#4a3142",
+      "#fef7ec"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#493343",
+      "#261f32"
+    ]
+  },
+  {
+    "product": "Tumbuh",
+    "id": "tumbuh",
+    "selection": "A",
+    "tagline": "Catatan tumbuh si kecil",
+    "workflow": [
+      "Catat",
+      "Amati",
+      "Tumbuh"
+    ],
+    "colors": [
+      "#65b698",
+      "#1f6e56",
+      "#153434",
+      "#edf6ee"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#28483f",
+      "#142d2d"
+    ]
+  },
+  {
+    "product": "Wellness Log",
+    "id": "wellness-log",
+    "selection": "A",
+    "tagline": "A daily health journal",
+    "workflow": [
+      "Log",
+      "Check",
+      "Reflect"
+    ],
+    "colors": [
+      "#21836b",
+      "#06493d",
+      "#0c272b",
+      "#e5f0e9"
+    ],
+    "font": "Lekuk",
+    "tier": "Full",
+    "secondaryFont": "Fraunces",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "darkIconColors": [
+      "#224a3e",
+      "#132c2c"
+    ]
+  }
+]

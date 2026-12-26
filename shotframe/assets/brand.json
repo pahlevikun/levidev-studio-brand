@@ -1,0 +1,28 @@
+{
+  "product": "Shotframe",
+  "id": "shotframe",
+  "selection": "A",
+  "tagline": "Code cards and store screenshots.",
+  "workflow": [
+    "Capture",
+    "Frame",
+    "Export"
+  ],
+  "colors": [
+    "#ffba4c",
+    "#d76719",
+    "#56321f",
+    "#fff6e5"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#48352a",
+    "#271f24"
+  ]
+}

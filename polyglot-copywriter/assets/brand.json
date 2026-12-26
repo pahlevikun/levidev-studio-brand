@@ -1,0 +1,28 @@
+{
+  "product": "Polyglot Copywriter",
+  "id": "polyglot-copywriter",
+  "selection": "A",
+  "tagline": "Revise source text with language-specific writing guidance.",
+  "workflow": [
+    "Read",
+    "Revise",
+    "Check"
+  ],
+  "colors": [
+    "#21c4bd",
+    "#007573",
+    "#0a373e",
+    "#e5f7f2"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#22494a",
+    "#142b32"
+  ]
+}

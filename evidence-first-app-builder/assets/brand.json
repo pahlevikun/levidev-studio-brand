@@ -1,0 +1,28 @@
+{
+  "product": "Evidence-first App Builder",
+  "id": "evidence-first-app-builder",
+  "selection": "A",
+  "tagline": "Plan an app stage by stage, with docs and design before code.",
+  "workflow": [
+    "Plan",
+    "Design",
+    "Prove"
+  ],
+  "colors": [
+    "#587796",
+    "#14283d",
+    "#111c2b",
+    "#eceeee"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#2e4354",
+    "#16242f"
+  ]
+}

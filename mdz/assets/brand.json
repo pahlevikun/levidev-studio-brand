@@ -1,0 +1,28 @@
+{
+  "product": "mdz",
+  "id": "mdz",
+  "selection": "A",
+  "tagline": "Turn a web page into Markdown.",
+  "workflow": [
+    "Fetch",
+    "Extract",
+    "Save"
+  ],
+  "colors": [
+    "#65ccfa",
+    "#1674bc",
+    "#123658",
+    "#edf8f9"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#263e57",
+    "#142537"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "product": "Ramu",
+  "id": "ramu",
+  "selection": "Lama",
+  "tagline": "One app for the small media jobs.",
+  "workflow": [
+    "Pick",
+    "Trim",
+    "Save"
+  ],
+  "colors": [
+    "#ffb2d5",
+    "#eb77af",
+    "#5d3753",
+    "#fff5f5"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#4d2b40",
+    "#281b2c"
+  ]
+}

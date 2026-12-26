@@ -1,0 +1,28 @@
+{
+  "product": "Proofmint",
+  "id": "proofmint",
+  "selection": "Lama",
+  "tagline": "Capture, redact, and export clean evidence on this device.",
+  "workflow": [
+    "Capture",
+    "Review",
+    "Share"
+  ],
+  "colors": [
+    "#8666d6",
+    "#452888",
+    "#231c46",
+    "#f1ecf5"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#352c50",
+    "#1d1b30"
+  ]
+}

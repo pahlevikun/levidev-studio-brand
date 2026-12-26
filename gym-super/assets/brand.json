@@ -1,0 +1,28 @@
+{
+  "product": "Gym Super",
+  "id": "gym-super",
+  "selection": "A",
+  "tagline": "A barbell logbook that treats your training as evidence.",
+  "workflow": [
+    "Plan",
+    "Lift",
+    "Log"
+  ],
+  "colors": [
+    "#cfdb64",
+    "#94ad33",
+    "#3e4a28",
+    "#f9fae8"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#38432c",
+    "#1b261f"
+  ]
+}

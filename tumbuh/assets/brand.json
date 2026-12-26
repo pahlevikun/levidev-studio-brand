@@ -1,0 +1,28 @@
+{
+  "product": "Tumbuh",
+  "id": "tumbuh",
+  "selection": "A",
+  "tagline": "Track your child's growth journey.",
+  "workflow": [
+    "Log",
+    "Watch",
+    "Grow"
+  ],
+  "colors": [
+    "#65b698",
+    "#1f6e56",
+    "#153434",
+    "#edf6ee"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#28483f",
+    "#142d2d"
+  ]
+}

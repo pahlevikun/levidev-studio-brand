@@ -1,0 +1,28 @@
+{
+  "product": "Stowly",
+  "id": "tabshelf",
+  "selection": "Lama",
+  "tagline": "Save tab sessions locally and resurface links that matter.",
+  "workflow": [
+    "Stash",
+    "Organize",
+    "Return"
+  ],
+  "colors": [
+    "#20bc84",
+    "#00664a",
+    "#0a3130",
+    "#e5f6eb"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#214638",
+    "#122b29"
+  ]
+}

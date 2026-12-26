@@ -1,0 +1,28 @@
+{
+  "product": "KertaScan",
+  "id": "kertascan",
+  "selection": "Lama",
+  "tagline": "Scan a page, straighten it, export it. Done on the device.",
+  "workflow": [
+    "Scan",
+    "Straighten",
+    "Export"
+  ],
+  "colors": [
+    "#c1d9ff",
+    "#8ab2ef",
+    "#3b4c6a",
+    "#f8fafa"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#2d405b",
+    "#182638"
+  ]
+}

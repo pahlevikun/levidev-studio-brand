@@ -1,0 +1,28 @@
+{
+  "product": "Tidepost",
+  "id": "tidepost",
+  "selection": "A",
+  "tagline": "A cozy postal game about a cat and a boat.",
+  "workflow": [
+    "Collect",
+    "Carry",
+    "Deliver"
+  ],
+  "colors": [
+    "#f6c087",
+    "#b5667e",
+    "#4a3142",
+    "#fef7ec"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "secondaryFont": "Fraunces",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "darkIconColors": [
+    "#493343",
+    "#261f32"
+  ]
+}
